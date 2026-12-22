@@ -1,42 +1,42 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-22T16:17:20-03:00",
+  "atualizadoEm": "2026-12-22T17:54:28-03:00",
   "lojas": {
     "super": {
       "horarios": {
         "seg": {
           "fechado": false,
-          "abre": "08:00",
+          "abre": "08:30",
           "fecha": "23:00"
         },
         "ter": {
           "fechado": false,
-          "abre": "08:00",
+          "abre": "08:30",
           "fecha": "23:00"
         },
         "qua": {
           "fechado": false,
-          "abre": "08:00",
+          "abre": "08:30",
           "fecha": "23:00"
         },
         "qui": {
           "fechado": false,
-          "abre": "08:00",
+          "abre": "08:30",
           "fecha": "23:00"
         },
         "sex": {
           "fechado": false,
-          "abre": "08:00",
+          "abre": "08:30",
           "fecha": "23:00"
         },
         "sab": {
           "fechado": false,
-          "abre": "08:00",
+          "abre": "08:30",
           "fecha": "23:00"
         },
         "dom": {
           "fechado": false,
-          "abre": "08:00",
+          "abre": "08:30",
           "fecha": "23:00"
         }
       },
@@ -83,8 +83,8 @@
         "es": ""
       },
       "textoAuto": {
-        "pt": "Todos os dias · 8h às 23h",
-        "es": "Todos los días · de 8 a 23 h"
+        "pt": "Todos os dias · 8h30 às 23h",
+        "es": "Todos los días · de 8:30 a 23 h"
       },
       "textoAutoVerao": {
         "pt": "Todos os dias · 7h à 1h30",
@@ -95,38 +95,38 @@
       "horarios": {
         "seg": {
           "fechado": false,
-          "abre": "11:00",
-          "fecha": "20:00"
+          "abre": "09:00",
+          "fecha": "22:30"
         },
         "ter": {
           "fechado": false,
-          "abre": "11:00",
-          "fecha": "20:00"
+          "abre": "09:00",
+          "fecha": "22:30"
         },
         "qua": {
           "fechado": false,
-          "abre": "11:00",
-          "fecha": "20:00"
+          "abre": "09:00",
+          "fecha": "22:30"
         },
         "qui": {
           "fechado": false,
-          "abre": "11:00",
-          "fecha": "20:00"
+          "abre": "09:00",
+          "fecha": "22:30"
         },
         "sex": {
           "fechado": false,
-          "abre": "11:00",
-          "fecha": "20:00"
+          "abre": "09:00",
+          "fecha": "22:30"
         },
         "sab": {
           "fechado": false,
-          "abre": "11:00",
-          "fecha": "20:00"
+          "abre": "09:00",
+          "fecha": "22:30"
         },
         "dom": {
           "fechado": false,
-          "abre": "11:00",
-          "fecha": "20:00"
+          "abre": "09:00",
+          "fecha": "22:30"
         }
       },
       "horariosVerao": {
@@ -172,8 +172,8 @@
         "es": ""
       },
       "textoAuto": {
-        "pt": "Todos os dias · 11h às 20h",
-        "es": "Todos los días · de 11 a 20 h"
+        "pt": "Todos os dias · 9h às 22h30",
+        "es": "Todos los días · de 9 a 22:30 h"
       },
       "textoAutoVerao": {
         "pt": "Todos os dias · 8h à meia-noite",
